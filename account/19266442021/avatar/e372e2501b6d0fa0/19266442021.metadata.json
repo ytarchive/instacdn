@@ -1,0 +1,211 @@
+{
+  "account": {
+    "pk": "19266442021",
+    "aigm_account_label_info": {
+      "is_enabled": false,
+      "attribution_label_text": null,
+      "is_auto_detected": false,
+      "is_manually_enabled": false
+    },
+    "friendship_status": {
+      "following": false,
+      "blocking": false,
+      "is_feed_favorite": false,
+      "outgoing_request": false,
+      "followed_by": false,
+      "incoming_request": false,
+      "is_restricted": false,
+      "is_bestie": false,
+      "muting": false,
+      "is_muting_reel": false
+    },
+    "gating": null,
+    "fbid_v2": "17841419260638305",
+    "is_memorialized": false,
+    "is_private": false,
+    "has_story_archive": null,
+    "is_coppa_enforced": null,
+    "should_show_web_ca_banner": null,
+    "supervision_info": null,
+    "is_regulated_c18": false,
+    "regulated_news_in_locations": [],
+    "bio_links": [
+      {
+        "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t51.71878-15/932246186_1930081961704918_778270714071236494_n.jpg?stp=dst-jpg_p168x168_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fb44d9&_nc_ohc=tqrAc2OBQy8Q7kNvwFBkM6D&_nc_oc=Ado-TL3WIAuX5sjWd1NGLagUZj7LdRLZb1dQb6WNuMAyALgPnJ6YpCsAWcOllsyLr8E&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=i0dEcKRydD6_SnqqeK-YyQ&_nc_ss=737a8&oh=00_AQVN3-D_t5w5c0S8IW0DLNOXUlFAPyIz-MwrJ_rLj9EQDA&oe=6B14AE92",
+        "is_pinned": true,
+        "link_id": "2747873542337422",
+        "link_type": "external",
+        "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Farclabstudios.com%2F%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAacb8fHx8LvPzSFfaunxEhk4XDszGDDbiXh1BaA-3nwZ-OV0Fhgk-BGXR8eUqg_aem_TLp94tO6P6qXbxnz4DCh6g&e=AUCnRqqQpCzHVFAshBsu1XL5MS2QpUr7Qq-n2incVX-XO_9K3Gc1axRYBEwAWqxwvGCLfgVDnaNOMYjiwQcuIGkuVQ6hOkdAh6EqRpEiVBvm28997D5lF0CJ0xx-ODE",
+        "media_accent_color_hex": "#A63640FF",
+        "media_type": "image",
+        "title": "Skill + Free Playbook",
+        "url": "https://arclabstudios.com",
+        "creation_source": "NONE"
+      },
+      {
+        "image_url": "",
+        "is_pinned": false,
+        "link_id": "2627900737623521",
+        "link_type": "external",
+        "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fyt.openinapp.co%2Fyms7y%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAae3Y9SEXjBezwS7Ra0UQLwTg2TzP-SE4CXRhYi4xKxIFitcusJ3GHS0de-t9g_aem_WBPtAen3GkJ7uiaJtB1SOA&e=AUAAMjk9BhTFcr1HnFtniOAPyWa1fLoZPmjYg1XUvf00NA9eaE4hoGUsqBbzA1dj-EJFZDz2TOldHepL0Lsv096m2d4tMh_lGaO6Q6kW0xfTKJHLj9u41aKttq96Ng0",
+        "media_accent_color_hex": "",
+        "media_type": "none",
+        "title": "YouTube",
+        "url": "https://yt.openinapp.co/yms7y",
+        "creation_source": "NONE"
+      },
+      {
+        "image_url": "",
+        "is_pinned": false,
+        "link_id": "1186092900415520",
+        "link_type": "external",
+        "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fdiscord.openinapp.co%2Fdkc4i%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAacWb87W5aPAl9Vih7iZ6Y1ejc9s0FfvpHImSgNtjDvU-Jg3UI9igwegKgRwFA_aem_mYxgurcJKRw8kFI8LLSjpg&e=AUBz9AV7UrpepyenmAZiJBHW8OngC4WKl1n3WCQ26mDD9FEKHKWI1XluoboknB44iKavNtPCyP1FpY53ET4ROgZHPa1OMcmCz8a6KNJ_ndgQzvql_XCQSDzPRexaKS4",
+        "media_accent_color_hex": "",
+        "media_type": "none",
+        "title": "Discord",
+        "url": "https://discord.openinapp.co/dkc4i",
+        "creation_source": "NONE"
+      }
+    ],
+    "linked_fb_info": null,
+    "meta_verified_benefits_info": {
+      "active_meta_verified_benefits": [
+        "ACCOUNT_PROTECTION",
+        "BIZ_LINKS_IN_REELS",
+        "CHAT_FONTS",
+        "CONSUMER_CORE",
+        "CUSTOMER_SUPPORT_CHAT_AND_EMAIL",
+        "CUSTOM_APP_ICON",
+        "CUSTOM_PROFILE_BIO_FONT",
+        "DIRECT_MESSAGE_PEEK",
+        "DISPLAY_ONLY_VOICE_AND_SOUND_EFFECTS",
+        "ENHANCED_CONTENT_PROTECTION",
+        "ENHANCED_LINK_SHEET",
+        "IG_ADVANCED_CONTENT_SCHEDULING",
+        "IG_ENHANCED_PROFILE_MENTIONS",
+        "IMAGINE_IMAGE",
+        "IMAGINE_VIDEO",
+        "LINKS_IN_POSTS",
+        "PERMISSIONS_MAX_DELEGATE_CAP",
+        "PREMIUM_BENCHMARKING",
+        "PREMIUM_INSIGHTS",
+        "PROFILE_PIN_LIMIT_INCREASE",
+        "QUIET_POST_TO_HIGHLIGHTS",
+        "QUIET_POST_TO_PROFILE",
+        "SEARCH_EXACT_MATCH",
+        "SEARCH_STORY_VIEWERS",
+        "STORY_CUSTOM_LISTS",
+        "STORY_EXTEND",
+        "STORY_FONTS",
+        "STORY_PREVIEW",
+        "STORY_REWATCH",
+        "STORY_SPOTLIGHT",
+        "STORY_SUPERLIKES",
+        "STORY_TIMESTAMP_IN_VIEWERS_LIST"
+      ]
+    },
+    "text_post_app_badge_label": null,
+    "show_text_post_app_badge": false,
+    "username": "yourtrainerarc",
+    "live_broadcast_visibility": null,
+    "live_broadcast_id": null,
+    "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/857247968_18132919012642022_154576018370173545_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GOCQGDPmTH00y2tAAGmav9kRKiUCbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Q8fMRvFmsFwQ7kNvwEbyuEv&_nc_oc=AdrvJTl7VIequ-Qnkej8t6NEM6VrVG2RrvGGsnkrd36DPX5kt06X_-kB-Ejbi6ni3XU&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=i0dEcKRydD6_SnqqeK-YyQ&_nc_ss=737a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQV-0TW3v0DAkJvIvanNlixSERfi4eeoPmuUNsdD53P3GQ&oe=6B14BB05",
+    "hd_profile_pic_url_info": {
+      "url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/857247968_18132919012642022_154576018370173545_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GOCQGDPmTH00y2tAAGmav9kRKiUCbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Q8fMRvFmsFwQ7kNvwEbyuEv&_nc_oc=AdrvJTl7VIequ-Qnkej8t6NEM6VrVG2RrvGGsnkrd36DPX5kt06X_-kB-Ejbi6ni3XU&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=i0dEcKRydD6_SnqqeK-YyQ&_nc_ss=737a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWTBPPrzv3jxXryuuR0QwKeZHslWJrO24SDp-EwQE5dCw&oe=6B14BB05",
+      "width": 0,
+      "height": 0
+    },
+    "is_unpublished": false,
+    "latest_reel_media": 1796134830,
+    "has_profile_pic": null,
+    "profile_pic_genai_tool_info": [],
+    "biography": "Tcg Page: @arc.lab.tcg \nZombie Series @day23.series \nAI Tips page: @arc.lab.studios \nFree Playbook in Bio 👇\nHIGGS-LCIXZ",
+    "full_name": "Your Trainer Arc",
+    "is_verified": true,
+    "show_account_transparency_details": true,
+    "account_type": 3,
+    "follower_count": 36182,
+    "mutual_followers_count": 1,
+    "profile_context_links_with_user_ids": [
+      {
+        "username": "andres9990_",
+        "id": null
+      }
+    ],
+    "profile_context_facepile_users": [
+      {
+        "profile_pic_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.75761-19/499760871_18001715006789709_3253438911798327850_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GOe_yR1N2FPkdvQ-ACo6LOxziSYtbvEnAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Z0e9JkYyZIUQ7kNvwEQV78-&_nc_oc=Adp8FDXeSPvpJsEPQAokDL7WRHBjJUUv_9A08Wrw2sFgSL_3w_13QTw9qaoUoka0V9w&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=i0dEcKRydD6_SnqqeK-YyQ&_nc_ss=737a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQXQXcgmHcyyOVdDOgbVvwQLX0YWVlEGBW1TNCkhpaJCEg&oe=6B14C6EE",
+        "id": "53529501708"
+      }
+    ],
+    "address_street": "",
+    "city_name": "",
+    "is_business": false,
+    "zip": "",
+    "biography_with_entities": {
+      "entities": [
+        {
+          "hashtag": null,
+          "user": {
+            "username": "arc.lab.studios",
+            "id": "80671779358"
+          }
+        },
+        {
+          "hashtag": null,
+          "user": {
+            "username": "arc.lab.tcg",
+            "id": "38432336995"
+          }
+        },
+        {
+          "hashtag": null,
+          "user": {
+            "username": "day23.series",
+            "id": "14781741806"
+          }
+        }
+      ]
+    },
+    "category": "",
+    "should_show_category": false,
+    "is_ring_creator": false,
+    "show_ring_award": false,
+    "ring_creator_metadata": {
+      "profile_background_color": null,
+      "profile_background_secondary_color": null
+    },
+    "account_badges": [],
+    "ai_agent_type": null,
+    "external_lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Farclabstudios.com%2F%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAacb8fHx8LvPzSFfaunxEhk4XDszGDDbiXh1BaA-3nwZ-OV0Fhgk-BGXR8eUqg_aem_TLp94tO6P6qXbxnz4DCh6g&e=AUA63WTdxGa62fVOqM9_vpPhmZ9xlGLfGzFXy9osi3WAJLe-DbLjQYSvdVQ9BlRx9S9bzgiIrfNzW4qHqb4G1JvrmVlfnB38S8G8VQdiFGNLd386TZT0LuDPTbYtcSw",
+    "external_url": "https://arclabstudios.com",
+    "pronouns": [],
+    "transparency_label": null,
+    "transparency_product": null,
+    "hide_creator_marketplace_badge": false,
+    "show_schools_badge": null,
+    "id": "19266442021",
+    "has_chaining": true,
+    "remove_message_entrypoint": false,
+    "is_embeds_disabled": false,
+    "is_cannes": false,
+    "is_professional_account": null,
+    "following_count": 10,
+    "media_count": 60,
+    "profile_inform_treatment_info": null,
+    "has_restyle_presets": false,
+    "total_clips_count": 1,
+    "has_visible_media_notes": false,
+    "short_drama_creator": null,
+    "has_longform_media": false,
+    "latest_besties_reel_media": 0,
+    "reel_media_seen_timestamp": null,
+    "count_media": 0,
+    "count_video": 0,
+    "count_saved": 0,
+    "count_mutual": 0,
+    "count_follow": 0,
+    "count_followed": 0,
+    "count_collection": 0
+  }
+}
