@@ -1,0 +1,37 @@
+{
+  "user": {
+    "__typename": "XDTUserDict",
+    "pk": "49408757879",
+    "friendship_status": {
+      "following": false
+    },
+    "id": "49408757879",
+    "interop_messaging_user_fbid": "17851008200645880",
+    "profile_pic_url": "https://scontent-den2-1.cdninstagram.com/v/t51.2885-19/259127582_1774289409426867_3731085254750328131_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby42MjAuYzIifQ&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2gHFD1ONex0uLuoIyJNa2imAuYtJHTpMvXIQ2C5XvowFkEtUHal1r21iden4DWSSmrc&_nc_ohc=RQl3MtMxCrwQ7kNvwFnrrUb&_nc_gid=kWdXfSXHhKudJSPqbD0XaQ&edm=APs17CUBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQUKlcYqIW-AXrO3zcRTmU7z4eObZon6NbEklA013F6ILw&oe=6B14C3DF&_nc_sid=10d13b",
+    "username": "gbll508",
+    "user_id": "49408757879",
+    "is_private": false,
+    "is_verified": false,
+    "aigm_account_label_info": {
+      "attribution_label_text": null,
+      "is_auto_detected": false,
+      "is_enabled": false,
+      "is_manually_enabled": false
+    },
+    "transparency_label": null,
+    "transparency_product": null,
+    "transparency_product_enabled": false
+  },
+  "expires": "0001-01-01T00:00:00",
+  "post_id": "17959741895937961",
+  "post_shortcode": "_zkpD9w-p",
+  "post_url": "https://www.instagram.com/stories/highlights/17959741895937961/",
+  "type": "highlight",
+  "highlight_title": "cartoons[finish]",
+  "owner_id": "49408757879",
+  "username": "gbll508",
+  "fullname": null,
+  "post_date": "2026-08-11T09:11:19",
+  "date": "2026-08-11T09:11:19",
+  "count": 2
+}
